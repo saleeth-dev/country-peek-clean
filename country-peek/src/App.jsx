@@ -11,7 +11,7 @@ function App() {
 
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/country/:name" element={<CountryPage />} />
+        <Route path="/country/:code" element={<CountryPage />} />
         <Route path="/favourites" element={<div>Favourites Page</div>} />
         <Route path="*" element={<NotFound />} />
       </Routes>
