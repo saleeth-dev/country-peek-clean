@@ -1,0 +1,18 @@
+.fav-btn {
+  margin-top: 10px;
+  padding: 6px 10px;
+  border: none;
+  background: #eee;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.fav-btn--saved {
+  background: crimson;
+  color: white;
+}
+
+.empty-state {
+  text-align: center;
+  margin-top: 50px;
+}
