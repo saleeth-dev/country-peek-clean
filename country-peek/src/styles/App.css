@@ -1,0 +1,50 @@
+:root {
+  --bg: #f4f6f8;
+  --text: #111;
+  --card-bg: white;
+  --header-bg: #1e293b;
+  --border: #ccc;
+}
+
+[data-theme="dark"] {
+  --bg: #111827;
+  --text: #f9fafb;
+  --card-bg: #1f2937;
+  --header-bg: #000;
+  --border: #444;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.card,
+.country-page,
+.back-btn {
+  background: var(--card-bg);
+  color: var(--text);
+}
+
+.header {
+  background: var(--header-bg);
+}
+
+.filter-bar {
+  display: flex;
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.filter-bar select,
+.theme-toggle {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  color: var(--text);
+}
+
+.theme-toggle {
+  cursor: pointer;
+}
